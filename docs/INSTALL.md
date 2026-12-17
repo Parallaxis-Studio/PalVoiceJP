@@ -1,33 +1,75 @@
 # PalVoice JP 安装说明
 
-适用 Windows 64 位 Steam 客户端 Build 27199634。需要单独安装 UE4SS。下列两种包选一即可。
+为《幻兽帕鲁》的佐伊、莉莉、纱夜和苍璃添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
 
-- **full-ja 完整包** 已包含四位塔主的 488 个日语 WAV，保留 Audio 目录即可。
-- runtime-only 纯运行时包可搭配源码根目录的 Audio 文件夹，或自行提供匹配的 WAV。
+**适用版本**　Steam Windows 64 位 · 游戏 1.1.0.106683（Build 27199634）· PalVoice JP v0.3.1-beta.1
 
-## 安装
+## 下载
 
-1. 退出游戏。确认已安装兼容的 UE4SS Palworld 4.0.0 手动版。不要重复安装加载器或混用创意工坊版。依赖项目见 [UE4SS Palworld](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0)。
-2. 解压所选 ZIP，将其中的 PalVoiceJP 文件夹复制到游戏的 Pal\Binaries\Win64\ue4ss\Mods 下。如果已有同名文件夹，先在游戏目录外完整备份，保留自己的 Audio 和配置文件。
-3. 完整包请确认已复制整个 Audio 文件夹。仅使用纯运行时包时，才需将自备的 WAV 放入 PalVoiceJP\Scripts\Audio。检查目录层次，避免多套一层 PalVoiceJP。只信任来源明确的插件，语音包只需 WAV。
-4. 备份 ue4ss\Mods\mods.txt，添加一行 PalVoiceJP : 1。已有同名行时修改那一行，不要重复添加或覆盖其他 Mod 的设置。
-5. 通过 Steam 启动，进入单机测试世界。触发一段音频已就位的塔主对话，在声音设置中调整 NPC 音量并应用。
+| 文件 | 何时需要 |
+| --- | --- |
+| [PalVoice JP 完整包 · 147.7 MiB](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.1/PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 488 个 WAV，无需 Python、模型或联网合成。 |
+| [UE4SS Palworld 4.0.0 · 普通版 ZIP](https://github.com/Okaetsu/RE-UE4SS/releases/download/palworld-4.0.0/UE4SS-Palworld.zip) | 首次安装加载器时下载。已装兼容的手动版可跳过。 |
 
-~~~text
-ue4ss/Mods/
-├── mods.txt
-└── PalVoiceJP/
-    └── Scripts/
-        ├── main.lua
-        ├── pv_config.lua
-        ├── pv_core.lua
-        ├── pv_audio.lua
-        ├── pv_map.lua
-        ├── PalVoiceAudio.dll
-        └── Audio/          ← 完整包内置 488 个 WAV
-            ├── 0001.wav
-            └── …
-~~~
+直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.1) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
+
+> **请先检查加载器。** 如果已启用 Steam 创意工坊版 UE4SS，请勿再安装手动版。两份加载器同时运行可能导致游戏崩溃。本教程仅覆盖手动版。
+
+## 安装步骤
+
+### 1. 找到游戏目录
+
+完全退出游戏。在 Steam 库中右键《幻兽帕鲁》，选择 **管理 → 浏览本地文件**。在打开的目录中依次进入 `Pal → Binaries → Win64`。能看到 `Palworld-Win64-Shipping.exe` 就找对了。
+
+### 2. 安装 UE4SS
+
+- **首次安装**　解压 `UE4SS-Palworld.zip`，将里面的 **`dwmapi.dll` 和整个 `ue4ss` 文件夹**复制到 `Win64`，与游戏的 EXE 放在同一层。
+- **已有兼容手动版**　确认 `Win64\ue4ss\UE4SS.dll` 和 `Win64\ue4ss\Mods\mods.txt` 存在，直接进入下一步。
+- **遇到覆盖提示**　先取消复制，核实已有加载器和其他 Mod 的版本并备份。不要覆盖已有的 `mods.txt`。
+
+### 3. 安装配音插件
+
+解压完整包，将里面的 **`PalVoiceJP` 文件夹**复制到 `Win64\ue4ss\Mods\`。升级前先把旧的 `PalVoiceJP` 整个移到游戏目录外备份，保留自己修改过的配置或音频。
+
+检查下列关键文件。若看到 `PalVoiceJP\PalVoiceJP\Scripts`，请把内层文件夹移上一层。
+
+```text
+Pal\Binaries\Win64\
+├── Palworld-Win64-Shipping.exe
+├── dwmapi.dll
+└── ue4ss\
+    ├── UE4SS.dll
+    └── Mods\
+        ├── mods.txt
+        └── PalVoiceJP\
+            └── Scripts\
+                ├── main.lua
+                ├── pv_audio.lua
+                ├── pv_config.lua
+                ├── pv_core.lua
+                ├── pv_map.lua
+                ├── PalVoiceAudio.dll
+                └── Audio\
+                    ├── 0001.wav
+                    ├── …
+                    └── 0488.wav
+```
+
+### 4. 启用插件
+
+备份 `Win64\ue4ss\Mods\mods.txt`，用记事本打开原文件，在最上方单独添加一行并保存。
+
+```text
+PalVoiceJP : 1
+```
+
+如果已经有 `PalVoiceJP : 0`，把 0 改成 1 即可。只保留一条 PalVoiceJP 记录，其他行保持原样。注意文件名应为 `mods.txt`，避免另存成 `mods.txt.txt`。
+
+### 5. 进游戏确认
+
+通过 Steam 启动游戏，进入单机世界。在声音设置中将 **NPC 音量** 调到 100% 并应用，再与任意一位已支持的塔主进行剧情对话。可保持简体中文字幕。选一段有对白的页面测试翻页和退出，纯动作页可能静音。
+
+若没有声音，先确认 Windows 默认播放设备和 NPC 音量，再检查 `Win64\ue4ss\UE4SS.log` 中是否出现 `[PalVoice] ready`。若已加载但某页无声，查看 `PalVoiceJP\Scripts\PalVoice.log` 中的 `missing` 或 `invalid`。
 
 ## 设置与排查
 

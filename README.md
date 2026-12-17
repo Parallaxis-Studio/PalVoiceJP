@@ -1,27 +1,79 @@
 # PalVoice JP
 
-为《幻兽帕鲁》塔主剧情对话播放逐页日语配音的非官方客户端 Mod。可保留中文字幕，使用游戏原有的 **NPC 音量** 调整配音。
+为《幻兽帕鲁》的佐伊、莉莉、纱夜和苍璃添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
 
-**含配音的完整包为 `win64-full-ja.zip`**，内含播放器和四位塔主的 488 个日语合成语音片段。安装完整包后无需另配音频。UE4SS 需单独安装。
+**适用版本**　Steam Windows 64 位 · 游戏 1.1.0.106683（Build 27199634）· PalVoice JP v0.3.1-beta.1
+
+## 下载
+
+| 文件 | 何时需要 |
+| --- | --- |
+| [PalVoice JP 完整包 · 147.7 MiB](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.1/PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 488 个 WAV，无需 Python、模型或联网合成。 |
+| [UE4SS Palworld 4.0.0 · 普通版 ZIP](https://github.com/Okaetsu/RE-UE4SS/releases/download/palworld-4.0.0/UE4SS-Palworld.zip) | 首次安装加载器时下载。已装兼容的手动版可跳过。 |
+
+直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.1) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
+
+> **请先检查加载器。** 如果已启用 Steam 创意工坊版 UE4SS，请勿再安装手动版。两份加载器同时运行可能导致游戏崩溃。本教程仅覆盖手动版。
 
 **[源码中的全部配音](Audio/)** · [佐伊样例](Audio/0132.wav) · [莉莉样例](Audio/0001.wav) · [纱夜样例](Audio/0236.wav) · [苍璃样例](Audio/0341.wav)
 
-源码 ZIP 包含与完整包一致的 488 个 WAV。使用纯运行时包时，可直接把源码中的 `Audio` 文件夹复制到 `PalVoiceJP/Scripts/` 下。语音公开分发权限尚未确认，含语音的版本目前仅供本地测试。
+## 安装步骤
 
-| 适用环境 | 目标版本 |
-| --- | --- |
-| 游戏 | Palworld Steam Windows x64 · 1.1.0.106683 · Build 27199634 |
-| 加载器 | [UE4SS Palworld 4.0.0](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0)，单独安装 |
-| 插件 | v0.3.1-beta.1 · 手动安装 · 未验证工坊兼容性 |
+### 1. 找到游戏目录
 
-[安装及卸载](docs/INSTALL.md) · [自行制作语音包](docs/VOICE_PACK.md) · [参与开发](docs/DEVELOPMENT.md) · [版本记录](CHANGELOG.md) · [分发说明](NOTICE.md)
+完全退出游戏。在 Steam 库中右键《幻兽帕鲁》，选择 **管理 → 浏览本地文件**。在打开的目录中依次进入 `Pal → Binaries → Win64`。能看到 `Palworld-Win64-Shipping.exe` 就找对了。
 
-## 游戏中会发生什么
+### 2. 安装 UE4SS
 
-- 对话框显示新一页时，插件读取台词 ID、说话人和分页信息。快速翻页、跳过、退出对话或切换说话人会停止上一段音频。
-- 映射不依赖字幕文字或固定剧情顺序。日语和简体中文各有一套分页表。其他语言按窗口段落分配音频，长译文可能出现错位。
-- 缺少文件或文件格式不符时跳过该段。纯动作页可以只显示原字幕。插件不改动游戏文本、任务或存档。
-- 语音从本地播放。玩家无需 Python、语音模型、合成服务或 API Key。
+- **首次安装**　解压 `UE4SS-Palworld.zip`，将里面的 **`dwmapi.dll` 和整个 `ue4ss` 文件夹**复制到 `Win64`，与游戏的 EXE 放在同一层。
+- **已有兼容手动版**　确认 `Win64\ue4ss\UE4SS.dll` 和 `Win64\ue4ss\Mods\mods.txt` 存在，直接进入下一步。
+- **遇到覆盖提示**　先取消复制，核实已有加载器和其他 Mod 的版本并备份。不要覆盖已有的 `mods.txt`。
+
+### 3. 安装配音插件
+
+解压完整包，将里面的 **`PalVoiceJP` 文件夹**复制到 `Win64\ue4ss\Mods\`。升级前先把旧的 `PalVoiceJP` 整个移到游戏目录外备份，保留自己修改过的配置或音频。
+
+检查下列关键文件。若看到 `PalVoiceJP\PalVoiceJP\Scripts`，请把内层文件夹移上一层。
+
+```text
+Pal\Binaries\Win64\
+├── Palworld-Win64-Shipping.exe
+├── dwmapi.dll
+└── ue4ss\
+    ├── UE4SS.dll
+    └── Mods\
+        ├── mods.txt
+        └── PalVoiceJP\
+            └── Scripts\
+                ├── main.lua
+                ├── pv_audio.lua
+                ├── pv_config.lua
+                ├── pv_core.lua
+                ├── pv_map.lua
+                ├── PalVoiceAudio.dll
+                └── Audio\
+                    ├── 0001.wav
+                    ├── …
+                    └── 0488.wav
+```
+
+### 4. 启用插件
+
+备份 `Win64\ue4ss\Mods\mods.txt`，用记事本打开原文件，在最上方单独添加一行并保存。
+
+```text
+PalVoiceJP : 1
+```
+
+如果已经有 `PalVoiceJP : 0`，把 0 改成 1 即可。只保留一条 PalVoiceJP 记录，其他行保持原样。注意文件名应为 `mods.txt`，避免另存成 `mods.txt.txt`。
+
+### 5. 进游戏确认
+
+通过 Steam 启动游戏，进入单机世界。在声音设置中将 **NPC 音量** 调到 100% 并应用，再与任意一位已支持的塔主进行剧情对话。可保持简体中文字幕。选一段有对白的页面测试翻页和退出，纯动作页可能静音。
+
+若没有声音，先确认 Windows 默认播放设备和 NPC 音量，再检查 `Win64\ue4ss\UE4SS.log` 中是否出现 `[PalVoice] ready`。若已加载但某页无声，查看 `PalVoiceJP\Scripts\PalVoice.log` 中的 `missing` 或 `invalid`。
+
+[设置、排查和卸载](docs/INSTALL.md) · [自制语音包](docs/VOICE_PACK.md) · [参与开发](docs/DEVELOPMENT.md) · [版本记录](CHANGELOG.md) · [分发说明](NOTICE.md)
 
 ## 映射范围
 
@@ -35,9 +87,9 @@
 
 一个台词 ID 可以跨多页。同一句在不同字幕布局下可能需要不同长度的片段。表中统计的是映射所需的文件编号，对应文件见 Audio 目录，仓库不含游戏台词正文。
 
-## 如何使用
+## 自制配音与源码构建
 
-1. 选择完整包或搭配自备 WAV 的纯运行时包，按[安装说明](docs/INSTALL.md)安装其中一个即可。
+1. 源码根目录的 Audio 文件夹包含与完整包一致的 488 个 WAV。自行编译纯运行时后，可把整个 Audio 文件夹复制到 PalVoiceJP/Scripts/ 下。
 2. 想自制配音时，对照 [routes.json](data/routes.json) 准备 WAV。可以只做一个角色或一页，缺失的编号会静音。
 3. 需要从源码构建时，在 Windows x64 使用 Python 3.14，执行以下命令。完整步骤见[开发说明](docs/DEVELOPMENT.md)。
 
@@ -48,4 +100,6 @@ python -X utf8 build.py --test --release --with-audio Audio
 
 ## 测试状态
 
-本版已在 Windows 通过 Lua 模拟窗口、分页映射、PCM 音量和系统播放接口测试。NPC 音量的实际游戏联动、不同语言的逐页同步和其他游戏版本仍需实机验证。出现问题时请通过 Issues 提供版本、角色、语言和复现步骤，避免上传完整日志、音频或存档。
+本版已在 Windows 通过 Lua 模拟窗口、分页映射、PCM 音量和系统播放接口测试。NPC 音量的实际游戏联动、不同语言的逐页同步和其他游戏版本仍需实机验证。出现问题时请通过 [Issues](https://github.com/Parallaxis-Studio/PalVoiceJP/issues) 提供版本、角色、语言和复现步骤，避免上传完整日志、音频或存档。
+
+本项目为非官方社区 Mod，语音由 AI 合成。当前版本已公开，项目记录中尚无合成语音公开分发授权的确认信息。
