@@ -1,0 +1,3359 @@
+{
+  "build": "27199634",
+  "names": {
+    "ゾーイ": "GrassBoss",
+    "リリィ": "ForestBoss",
+    "サヤ": "SakurajimaBoss",
+    "アウリ": "SorajimaBoss",
+    "Zoe": "GrassBoss",
+    "Lily": "ForestBoss",
+    "Saya": "SakurajimaBoss",
+    "Auri": "SorajimaBoss",
+    "조이": "GrassBoss",
+    "릴리": "ForestBoss",
+    "사야": "SakurajimaBoss",
+    "아우리": "SorajimaBoss",
+    "Зои": "GrassBoss",
+    "Лили": "ForestBoss",
+    "Сая": "SakurajimaBoss",
+    "Аури": "SorajimaBoss",
+    "佐伊": "GrassBoss",
+    "莉莉": "ForestBoss",
+    "纱夜": "SakurajimaBoss",
+    "苍璃": "SorajimaBoss",
+    "紗夜": "SakurajimaBoss",
+    "蒼璃": "SorajimaBoss"
+  },
+  "ids": {
+    "quest_boss_completed_desc_zoe1": {
+      "actor": "GrassBoss",
+      "ja": [
+        167,
+        169
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        166,
+        168
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_completed_desc_zoe2": {
+      "actor": "GrassBoss",
+      "ja": [
+        182,
+        184
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        181,
+        183,
+        185
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_boss_completed_desc_zoe3": {
+      "actor": "GrassBoss",
+      "ja": [
+        196,
+        199,
+        201
+      ],
+      "jap": [
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        0,
+        197,
+        198,
+        200
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_boss_completed_desc_zoe_replay": {
+      "actor": "GrassBoss",
+      "ja": [
+        162
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        162
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_boss_inprogress_desc_zoe1": {
+      "actor": "GrassBoss",
+      "ja": [
+        164
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        163,
+        165
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_inprogress_desc_zoe2": {
+      "actor": "GrassBoss",
+      "ja": [
+        178,
+        180
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        177,
+        179
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_inprogress_desc_zoe3": {
+      "actor": "GrassBoss",
+      "ja": [
+        193,
+        195
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        192,
+        194
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_inprogress_desc_zoe_replay": {
+      "actor": "GrassBoss",
+      "ja": [
+        161
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        161
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_boss_reward_desc_zoe": {
+      "actor": "GrassBoss",
+      "ja": [
+        202,
+        203
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        202,
+        203
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_start_desc_zoe1": {
+      "actor": "GrassBoss",
+      "ja": [
+        135,
+        137,
+        140
+      ],
+      "jap": [
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        134,
+        136,
+        138,
+        139,
+        141
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_boss_start_desc_zoe2": {
+      "actor": "GrassBoss",
+      "ja": [
+        171,
+        173,
+        175
+      ],
+      "jap": [
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        170,
+        172,
+        174,
+        176
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_boss_start_desc_zoe3": {
+      "actor": "GrassBoss",
+      "ja": [
+        187,
+        189,
+        191
+      ],
+      "jap": [
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        186,
+        188,
+        190,
+        191
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_boss_start_desc_zoe_notcleard": {
+      "actor": "GrassBoss",
+      "ja": [
+        132,
+        133
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        132,
+        133
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_boss_start_desc_zoe_replay": {
+      "actor": "GrassBoss",
+      "ja": [
+        158,
+        160
+      ],
+      "jap": [
+        1,
+        1
+      ],
+      "zh": [
+        157,
+        159
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_main_talkgrassboss": {
+      "actor": "GrassBoss",
+      "ja": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "zh": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "quest_main_talkgrassboss_loop": {
+      "actor": "GrassBoss",
+      "ja": [
+        216,
+        217
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        216,
+        217
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_main_talkskyboss": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "zh": [
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "quest_main_talkskybossagain_01": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        456
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        456
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_main_talkskybossagain_01_choice_no": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        488
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        488
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_main_talkskybossagain_01_choice_yes": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        459,
+        460,
+        0,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        0,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "zh": [
+        459,
+        460,
+        0,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        0,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "quest_main_talkskybossagain_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        457,
+        458
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        457,
+        458
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_020_01": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        395
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        395
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_020_03": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        402,
+        403,
+        404,
+        405,
+        406
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        402,
+        403,
+        404,
+        405,
+        406
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_020_ordered_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        396
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        396
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_030_02": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        409,
+        410
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        409,
+        410
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_030_04": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        412
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        412
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_030_06": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        413
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        413
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_030_08": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        419
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        419
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_030_10": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        421,
+        422,
+        423,
+        424,
+        425
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        421,
+        422,
+        423,
+        424,
+        425
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_040_01": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        341,
+        342,
+        343,
+        0,
+        0,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "zh": [
+        341,
+        342,
+        343,
+        0,
+        0,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_040_03": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        373,
+        374,
+        375,
+        376,
+        377,
+        378
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zh": [
+        373,
+        374,
+        375,
+        376,
+        377,
+        378
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_050_01": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        379
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        379
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_050_03": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        381,
+        382
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        381,
+        382
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_050_05": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        0,
+        0,
+        383,
+        384,
+        0,
+        0,
+        385,
+        386,
+        387,
+        388
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "zh": [
+        0,
+        0,
+        383,
+        384,
+        0,
+        0,
+        385,
+        386,
+        387,
+        388
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_050_ordered_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        380
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        380
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_02": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        407,
+        408
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        407,
+        408
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_04": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        411
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        411
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_06": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        414,
+        415,
+        416,
+        417,
+        418
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        414,
+        415,
+        416,
+        417,
+        418
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_08": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        420
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        420
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_10": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        426,
+        427,
+        428,
+        429
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        426,
+        427,
+        428,
+        429
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_12": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        430
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        430
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_060_14": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        431
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        431
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_auri_talk_beforedefeat_01": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        389,
+        390,
+        391,
+        392
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_020_01": {
+      "actor": "ForestBoss",
+      "ja": [
+        10,
+        0,
+        11,
+        12,
+        13
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        10,
+        0,
+        11,
+        12,
+        13
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_020_03": {
+      "actor": "ForestBoss",
+      "ja": [
+        0,
+        25,
+        26,
+        27,
+        28,
+        0,
+        29,
+        0,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "zh": [
+        0,
+        25,
+        26,
+        27,
+        28,
+        0,
+        29,
+        0,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_020_ordered_loop": {
+      "actor": "ForestBoss",
+      "ja": [
+        19
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        19
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_030_01": {
+      "actor": "ForestBoss",
+      "ja": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_040_02": {
+      "actor": "ForestBoss",
+      "ja": [
+        50
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        50
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_040_04": {
+      "actor": "ForestBoss",
+      "ja": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zh": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_040_06": {
+      "actor": "ForestBoss",
+      "ja": [
+        59
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        59
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_01": {
+      "actor": "ForestBoss",
+      "ja": [
+        60
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        60
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_03": {
+      "actor": "ForestBoss",
+      "ja": [
+        61
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        61
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_05": {
+      "actor": "ForestBoss",
+      "ja": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zh": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_07": {
+      "actor": "ForestBoss",
+      "ja": [
+        68
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        68
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_09": {
+      "actor": "ForestBoss",
+      "ja": [
+        69
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        69
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_11": {
+      "actor": "ForestBoss",
+      "ja": [
+        70
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        70
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_050_13": {
+      "actor": "ForestBoss",
+      "ja": [
+        71,
+        0,
+        72
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        71,
+        0,
+        72
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_060_01": {
+      "actor": "ForestBoss",
+      "ja": [
+        73,
+        0,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "zh": [
+        73,
+        0,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_02": {
+      "actor": "ForestBoss",
+      "ja": [
+        90,
+        91
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        90,
+        91
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_04": {
+      "actor": "ForestBoss",
+      "ja": [
+        92
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        92
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_06": {
+      "actor": "ForestBoss",
+      "ja": [
+        93
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        93
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_08": {
+      "actor": "ForestBoss",
+      "ja": [
+        94,
+        95
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        94,
+        95
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_10": {
+      "actor": "ForestBoss",
+      "ja": [
+        96
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        96
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_12": {
+      "actor": "ForestBoss",
+      "ja": [
+        97
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        97
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_14": {
+      "actor": "ForestBoss",
+      "ja": [
+        0,
+        0,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zh": [
+        0,
+        0,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_16": {
+      "actor": "ForestBoss",
+      "ja": [
+        104,
+        105,
+        106,
+        0,
+        107
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        104,
+        105,
+        106,
+        0,
+        107
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_070_completed_loop_lily": {
+      "actor": "ForestBoss",
+      "ja": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_beforedefeat_01": {
+      "actor": "ForestBoss",
+      "ja": [
+        16,
+        0,
+        17,
+        18
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        16,
+        0,
+        17,
+        18
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_beforedefeat_02": {
+      "actor": "ForestBoss",
+      "ja": [
+        20,
+        21
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        20,
+        21
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_beforedefeat_03": {
+      "actor": "ForestBoss",
+      "ja": [
+        0,
+        7
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        0,
+        7
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_beforedefeat_04": {
+      "actor": "ForestBoss",
+      "ja": [
+        0,
+        8,
+        9
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        0,
+        8,
+        9
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_lily_talk_beforedefeat_05": {
+      "actor": "ForestBoss",
+      "ja": [
+        14,
+        15
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        14,
+        15
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_010": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        0,
+        246,
+        247,
+        248,
+        249
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "zh": [
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        0,
+        246,
+        247,
+        248,
+        249
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_010_loop": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        250
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        250
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_010_no": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        255,
+        256,
+        0
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        255,
+        256,
+        0
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_010_yes": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        251,
+        252,
+        253,
+        254
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        251,
+        252,
+        253,
+        254
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_020_selectitem_correct": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "zh": [
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_020_selectitem_wrong": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        257,
+        258
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        257,
+        258
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_020_selectitem_wrong_biocoolant": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        266,
+        267
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        266,
+        267
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_020_selectitem_wrong_fireorgan": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        262,
+        263,
+        264,
+        265
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        262,
+        263,
+        264,
+        265
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_020_selectitem_wrong_grenade": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        259,
+        260,
+        261
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        259,
+        260,
+        261
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_030_02": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        0,
+        0,
+        293,
+        294,
+        295,
+        0,
+        0,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "zh": [
+        0,
+        0,
+        293,
+        294,
+        295,
+        0,
+        0,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_030_loop": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        236
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        236
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_030_selectitem_correct": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        287,
+        288,
+        289,
+        290,
+        291,
+        292
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zh": [
+        287,
+        288,
+        289,
+        290,
+        291,
+        292
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_030_selectitem_wrong_fishingbait": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        285,
+        286
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        285,
+        286
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_030_selectitem_wrong_venom": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        283,
+        284
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        283,
+        284
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_040_03": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        306
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        306
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_040_05": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zh": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_040_07": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        313,
+        314,
+        315
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        313,
+        314,
+        315
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_040_09": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        316,
+        317,
+        318
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        316,
+        317,
+        318
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_040_completed_loop_saya": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        237,
+        238
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        237,
+        238
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_bosscapture_saya_talk_beforedefeat_01": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        320,
+        321,
+        322,
+        323
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        320,
+        321,
+        322,
+        323
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_completed_desc_zoe5": {
+      "actor": "GrassBoss",
+      "ja": [
+        150,
+        152,
+        154,
+        156
+      ],
+      "jap": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        149,
+        151,
+        153,
+        155
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_inprogress_desc_zoe5": {
+      "actor": "GrassBoss",
+      "ja": [
+        148
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        148
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_start_desc_zoe5": {
+      "actor": "GrassBoss",
+      "ja": [
+        142,
+        144,
+        146,
+        147
+      ],
+      "jap": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "zh": [
+        142,
+        143,
+        145,
+        146,
+        147
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_towerbossawaken_auri_talk_010": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        435,
+        436,
+        437,
+        438
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        435,
+        436,
+        437,
+        438
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_towerbossawaken_auri_talk_010_ordered_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        439,
+        440
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        439,
+        440
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossawaken_auri_talk_020": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        432,
+        433,
+        434
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        432,
+        433,
+        434
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_towerbossawaken_auri_talk_020_completed_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        441
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        441
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossawaken_lily_talk_010": {
+      "actor": "ForestBoss",
+      "ja": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "zh": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "quest_sub_towerbossawaken_lily_talk_010_ordered_loop": {
+      "actor": "ForestBoss",
+      "ja": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "zh": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "quest_sub_towerbossawaken_lily_talk_020": {
+      "actor": "ForestBoss",
+      "ja": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zh": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "quest_sub_towerbossawaken_lily_talk_020_completed_loop": {
+      "actor": "ForestBoss",
+      "ja": [
+        121,
+        122
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        121,
+        122
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossawaken_saya_talk_010": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        333,
+        334,
+        335,
+        336
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        333,
+        334,
+        335,
+        336
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_towerbossawaken_saya_talk_010_ordered_loop": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        337
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        337
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossawaken_saya_talk_020": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        330,
+        331,
+        332
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        330,
+        331,
+        332
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_towerbossawaken_saya_talk_020_completed_loop": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        338,
+        339,
+        340
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        338,
+        339,
+        340
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_towerbossawaken_zoe_talk_010": {
+      "actor": "GrassBoss",
+      "ja": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zh": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "quest_sub_towerbossawaken_zoe_talk_010_ordered_loop": {
+      "actor": "GrassBoss",
+      "ja": [
+        225,
+        226
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        225,
+        226
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossawaken_zoe_talk_020": {
+      "actor": "GrassBoss",
+      "ja": [
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "zh": [
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "quest_sub_towerbossawaken_zoe_talk_020_completed_loop": {
+      "actor": "GrassBoss",
+      "ja": [
+        235
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        235
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_auri_talk_010": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        397,
+        398,
+        399
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        397,
+        398,
+        399
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_towerbossrejoin_auri_talk_010_no": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        400
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        400
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_auri_talk_010_ordered_loop": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        393
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        393
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_auri_talk_010_yes": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        401
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        401
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_auri_talk_020": {
+      "actor": "SorajimaBoss",
+      "ja": [
+        394
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        394
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_lily_talk_010": {
+      "actor": "ForestBoss",
+      "ja": [
+        1,
+        2,
+        3
+      ],
+      "jap": [
+        1,
+        2,
+        3
+      ],
+      "zh": [
+        1,
+        2,
+        3
+      ],
+      "zhp": [
+        1,
+        2,
+        3
+      ]
+    },
+    "quest_sub_towerbossrejoin_lily_talk_010_no": {
+      "actor": "ForestBoss",
+      "ja": [
+        0,
+        0,
+        23,
+        24
+      ],
+      "jap": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "zh": [
+        0,
+        0,
+        23,
+        24
+      ],
+      "zhp": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "quest_sub_towerbossrejoin_lily_talk_010_ordered_loop": {
+      "actor": "ForestBoss",
+      "ja": [
+        6
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        6
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_lily_talk_010_yes": {
+      "actor": "ForestBoss",
+      "ja": [
+        22
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        22
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_lily_talk_020": {
+      "actor": "ForestBoss",
+      "ja": [
+        4,
+        5
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        4,
+        5
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossrejoin_saya_talk_010": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        325,
+        326
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        325,
+        326
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossrejoin_saya_talk_010_no": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        327
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        327
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_saya_talk_010_ordered_loop": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        319
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        319
+      ],
+      "zhp": [
+        1
+      ]
+    },
+    "quest_sub_towerbossrejoin_saya_talk_010_yes": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        328,
+        329
+      ],
+      "jap": [
+        1,
+        2
+      ],
+      "zh": [
+        328,
+        329
+      ],
+      "zhp": [
+        1,
+        2
+      ]
+    },
+    "quest_sub_towerbossrejoin_saya_talk_020": {
+      "actor": "SakurajimaBoss",
+      "ja": [
+        324
+      ],
+      "jap": [
+        1
+      ],
+      "zh": [
+        324
+      ],
+      "zhp": [
+        1
+      ]
+    }
+  }
+}
