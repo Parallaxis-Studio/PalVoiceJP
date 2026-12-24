@@ -1,23 +1,27 @@
 ## PalVoice JP · 塔主日语剧情配音
 
-为《幻兽帕鲁》的佐伊、莉莉、纱夜和苍璃添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
+为《幻兽帕鲁》的佐伊、莉莉、纱夜、苍璃和维克托添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
 
-**适用版本**　Steam Windows 64 位 · 游戏 1.1.0.106683（Build 27199634）· PalVoice JP v0.3.1-beta.1
+本次新增维克托的 82 段日语配音，覆盖 27 个台词 ID，包含战前对话、研究委托与招募剧情。已平衡响度，原有角色的配音和映射保持不变。
+
+[Steam 创意工坊版](https://steamcommunity.com/sharedfiles/filedetails/?id=3857835813) 已通过游戏内验证。工坊版与下方手动版请二选一。
+
+**适用版本**　Steam Windows 64 位 · 游戏 1.1.1.106792（Build 27405241）· PalVoice JP v0.3.1-beta.3
 
 ## 下载
 
 | 文件 | 何时需要 |
 | --- | --- |
-| [PalVoice JP 完整包 · 147.7 MiB](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.1/PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 488 个 WAV，无需 Python、模型或联网合成。 |
+| [PalVoice JP 完整包](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.3/PalVoiceJP-v0.3.1-beta.3-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 570 个 WAV，无需 Python、模型或联网合成。 |
 | [UE4SS Palworld 4.0.0 · 普通版 ZIP](https://github.com/Okaetsu/RE-UE4SS/releases/download/palworld-4.0.0/UE4SS-Palworld.zip) | 首次安装加载器时下载。已装兼容的手动版可跳过。 |
 
-直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.1) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
+直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.3) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.3-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
 
 > **请先检查加载器。** 如果已启用 Steam 创意工坊版 UE4SS，请勿再安装手动版。两份加载器同时运行可能导致游戏崩溃。本教程仅覆盖手动版。
 
 ## 本版内容
 
-覆盖 126 个台词 ID，共 488 个语音片段。包括佐伊 104 段、莉莉 131 段、纱夜 105 段、苍璃 148 段。支持剧情分支、招募任务和招募后的对话互动。
+覆盖 153 个台词 ID，共 570 个语音片段。包括佐伊 104 段、莉莉 131 段、纱夜 105 段、苍璃 148 段、维克托 82 段。支持剧情分支、招募任务和招募后的对话互动。
 
 ## 安装步骤
 
@@ -56,7 +60,7 @@ Pal\Binaries\Win64\
                 └── Audio\
                     ├── 0001.wav
                     ├── …
-                    └── 0488.wav
+                    └── 0570.wav
 ```
 
 ### 4. 启用插件
@@ -81,4 +85,4 @@ PalVoiceJP : 1
 
 本版为 Beta。其他语言的分页可能错位，游戏更新后可能需要重新适配。NPC 音量联动仍需更多实机反馈。详见[安装与故障排查](https://github.com/Parallaxis-Studio/PalVoiceJP/blob/main/docs/INSTALL.md)。[反馈问题](https://github.com/Parallaxis-Studio/PalVoiceJP/issues)时请提供版本、字幕语言、角色和操作步骤。
 
-本项目为非官方社区 Mod，语音由 AI 合成。当前版本已公开，项目记录中尚无合成语音公开分发授权的确认信息。
+本项目为非官方社区 Mod，语音由 AI 合成。维克托的语音由 Qwen3-TTS VoiceDesign 生成，经 DIO RVC 转换音色。详见分发说明。

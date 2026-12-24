@@ -1,21 +1,25 @@
 # PalVoice JP
 
-为《幻兽帕鲁》的佐伊、莉莉、纱夜和苍璃添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
+为《幻兽帕鲁》的佐伊、莉莉、纱夜、苍璃和维克托添加逐页日语 AI 配音。保留游戏当前字幕语言，可以用中文字幕听日语对白。翻页、跳过或关闭对话框时，上一段语音会停止。
 
-**适用版本**　Steam Windows 64 位 · 游戏 1.1.0.106683（Build 27199634）· PalVoice JP v0.3.1-beta.1
+本次新增维克托的 82 段日语配音，覆盖 27 个台词 ID，包含战前对话、研究委托与招募剧情。已平衡响度，原有角色的配音和映射保持不变。
+
+[Steam 创意工坊版](https://steamcommunity.com/sharedfiles/filedetails/?id=3857835813) 已通过游戏内验证。工坊版与下方手动版请二选一。
+
+**适用版本**　Steam Windows 64 位 · 游戏 1.1.1.106792（Build 27405241）· PalVoice JP v0.3.1-beta.3
 
 ## 下载
 
 | 文件 | 何时需要 |
 | --- | --- |
-| [PalVoice JP 完整包 · 147.7 MiB](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.1/PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 488 个 WAV，无需 Python、模型或联网合成。 |
+| [PalVoice JP 完整包](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/download/v0.3.1-beta.3/PalVoiceJP-v0.3.1-beta.3-win64-full-ja.zip) | 玩家下载这个包。内含播放器和全部 570 个 WAV，无需 Python、模型或联网合成。 |
 | [UE4SS Palworld 4.0.0 · 普通版 ZIP](https://github.com/Okaetsu/RE-UE4SS/releases/download/palworld-4.0.0/UE4SS-Palworld.zip) | 首次安装加载器时下载。已装兼容的手动版可跳过。 |
 
-直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.1) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.1-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
+直链打不开时，请在 [Mod 发布页](https://github.com/Parallaxis-Studio/PalVoiceJP/releases/tag/v0.3.1-beta.3) 的 **Assets** 中选择 `PalVoiceJP-v0.3.1-beta.3-win64-full-ja.zip`，在 [UE4SS 发布页](https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0) 选择 `UE4SS-Palworld.zip`。带 `_zDev` 的包供开发使用。GitHub 的 `Source code` 归档需要自行编译。
 
 > **请先检查加载器。** 如果已启用 Steam 创意工坊版 UE4SS，请勿再安装手动版。两份加载器同时运行可能导致游戏崩溃。本教程仅覆盖手动版。
 
-**[源码中的全部配音](Audio/)** · [佐伊样例](Audio/0132.wav) · [莉莉样例](Audio/0001.wav) · [纱夜样例](Audio/0236.wav) · [苍璃样例](Audio/0341.wav)
+**[源码中的全部配音](Audio/)** · [维克托样例](Audio/0498.wav) · [佐伊样例](Audio/0132.wav) · [莉莉样例](Audio/0001.wav) · [纱夜样例](Audio/0236.wav) · [苍璃样例](Audio/0341.wav)
 
 ## 安装步骤
 
@@ -54,7 +58,7 @@ Pal\Binaries\Win64\
                 └── Audio\
                     ├── 0001.wav
                     ├── …
-                    └── 0488.wav
+                    └── 0570.wav
 ```
 
 ### 4. 启用插件
@@ -83,13 +87,14 @@ PalVoiceJP : 1
 | 莉莉 Lily | ForestBoss | 38 | 131 |
 | 纱夜 Saya | SakurajimaBoss | 29 | 105 |
 | 苍璃 Auri | SorajimaBoss | 36 | 148 |
-| 合计 | | **126** | **488** |
+| 维克托 Victor | SnowBoss | 27 | 82 |
+| 合计 | | **153** | **570** |
 
 一个台词 ID 可以跨多页。同一句在不同字幕布局下可能需要不同长度的片段。表中统计的是映射所需的文件编号，对应文件见 Audio 目录，仓库不含游戏台词正文。
 
 ## 自制配音与源码构建
 
-1. 源码根目录的 Audio 文件夹包含与完整包一致的 488 个 WAV。自行编译纯运行时后，可把整个 Audio 文件夹复制到 PalVoiceJP/Scripts/ 下。
+1. 源码根目录的 Audio 文件夹包含与完整包一致的 570 个 WAV。自行编译纯运行时后，可把整个 Audio 文件夹复制到 PalVoiceJP/Scripts/ 下。
 2. 想自制配音时，对照 [routes.json](data/routes.json) 准备 WAV。可以只做一个角色或一页，缺失的编号会静音。
 3. 需要从源码构建时，在 Windows x64 使用 Python 3.14，执行以下命令。完整步骤见[开发说明](docs/DEVELOPMENT.md)。
 
@@ -102,4 +107,4 @@ python -X utf8 build.py --test --release --with-audio Audio
 
 本版已在 Windows 通过 Lua 模拟窗口、分页映射、PCM 音量和系统播放接口测试。NPC 音量的实际游戏联动、不同语言的逐页同步和其他游戏版本仍需实机验证。出现问题时请通过 [Issues](https://github.com/Parallaxis-Studio/PalVoiceJP/issues) 提供版本、角色、语言和复现步骤，避免上传完整日志、音频或存档。
 
-本项目为非官方社区 Mod，语音由 AI 合成。当前版本已公开，项目记录中尚无合成语音公开分发授权的确认信息。
+本项目为非官方社区 Mod，语音由 AI 合成。维克托的语音由 Qwen3-TTS VoiceDesign 生成，经 DIO RVC 转换音色。详见分发说明。

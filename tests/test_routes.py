@@ -12,7 +12,14 @@ sys.path.insert(0, str(ROOT))
 from build import SCRIPTS, routes, check_audio
 
 data, slots = routes()
-assert len(data["ids"]) == 126 and slots == set(range(1, 489))
+assert len(data["ids"]) == 153 and slots == set(range(1, 571))
+victor = [r for r in data["ids"].values() if r["actor"] == "SnowBoss"]
+assert len(victor) == 27
+for lang in ("ja", "zh"):
+    assert {i for r in victor for i in r[lang] if i} == set(range(489, 571))
+    old = {i for r in data["ids"].values() if r["actor"] != "SnowBoss" for i in r[lang] if i}
+    assert old <= set(range(1, 489))
+    assert len(old) == {"ja": 454, "zh": 461}[lang]
 os.chdir(SCRIPTS)
 lua = LuaRuntime(unpack_returned_tuples=True)
 lua.execute("package.path='./?.lua;'..package.path; db=require('pv_map'); M=require('pv_core')")

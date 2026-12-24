@@ -10,8 +10,8 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
-BUILD = "27199634"
-VERSION = "0.3.1-beta.1"
+BUILD = "27405241"
+VERSION = "0.3.1-beta.3"
 SCRIPTS = ROOT / "build/PalVoiceJP/Scripts"
 SOURCES = ("main.lua", "pv_config.lua", "pv_core.lua", "pv_audio.lua")
 DLL = "PalVoiceAudio.dll"

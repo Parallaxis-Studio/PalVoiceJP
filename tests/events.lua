@@ -68,7 +68,7 @@ for k,r in pairs(db.ids) do
     end
 end
 assert(reported==730 and volumeCalls==1)
-local seen=0;for _ in pairs(actors)do seen=seen+1 end;assert(seen==4)
+local seen=0;for _ in pairs(actors)do seen=seen+1 end;assert(seen==5 and actors.SnowBoss)
 for k,r in pairs(db.ids) do
     if r.zh[1]>0 then
         display(k,r)
